@@ -97,7 +97,7 @@ body[data-p="panel"]{--brass:#7fe0c3;--neon:#4fb3ff}
 @keyframes mq{to{transform:translateX(-100%)}}
 .camw{position:fixed;z-index:7;width:clamp(150px,18vw,260px);aspect-ratio:1;border-radius:50%;overflow:hidden;border:3px solid var(--neon);box-shadow:0 0 28px rgba(255,61,110,.7);display:none}
 .camw video{width:100%;height:100%;object-fit:cover;transform:scaleX(-1)}
-.camw b{position:absolute;left:50%;bottom:8%;transform:translateX(-50%);background:#e11;color:#fff;font-size:12px;padding:2px 10px;border-radius:99px}
+.camw b{position:absolute;left:50%;bottom:5%;transform:translateX(-50%);background:rgba(225,17,17,.88);color:#fff;font-size:max(6px,calc(var(--w,150px)*.055));line-height:1.2;padding:.1em .7em;border-radius:99px;white-space:nowrap;letter-spacing:.3px}
 .pos-tl{left:24px;top:64px}.pos-tr{right:24px;top:64px}.pos-bl{left:24px;bottom:56px}.pos-br{right:24px;bottom:56px}
 
 .bar{position:sticky;top:0;z-index:8}
@@ -263,8 +263,9 @@ body::after,.bar h1,.np,.wrap>.card,.home>.card,.modal .card,.flash{animation:no
 <script>
 const DEF={bar:'Rockola Karaoke',premium:true,price:5,max:3,pin:'1234',auto:true,mesas:12,cam:false,camPos:'br',fsAuto:true,ytKey:'',ytClient:true,ytLim:5};
 const S={songs:[],queue:[],cfg:[],claps:[]};
-const VER='1.9';
-const LOG=[['1.9','19 nov 2026',['La pantalla usa siempre el video actual del Catálogo: si cambias o arreglas el enlace de una canción que ya estaba en la cola o sonando, la pantalla lo toma sola.','Pasar a la siguiente canción ya no puede saltarse una canción si se pulsa desde el panel justo cuando el video termina.']],
+const VER='1.9.1';
+const LOG=[['1.9.1','6 dic 2026',['Corregido: la etiqueta «● EN VIVO» de la cámara ahora es pequeña y se ajusta al tamaño del círculo, para que ya no tape la imagen del cantante.']],
+['1.9','19 nov 2026',['La pantalla usa siempre el video actual del Catálogo: si cambias o arreglas el enlace de una canción que ya estaba en la cola o sonando, la pantalla lo toma sola.','Pasar a la siguiente canción ya no puede saltarse una canción si se pulsa desde el panel justo cuando el video termina.']],
 ['1.8','19 nov 2026',['La barra de noticias ya no repite el mensaje dos veces y su velocidad se ajusta al largo del texto.','Más control de la cámara: lugares rápidos, posición horizontal y vertical, tamaño y forma, con vista previa en Ajustes.']],
 ['1.7','19 nov 2026',['Al terminar el video, la pantalla vuelve sola a la vista principal, aunque «pasar al siguiente» esté apagado.','El botón del panel cambia según el momento: «Empezar la primera canción», «Terminar y pasar a la siguiente» o «Sin canciones en espera».','En el celular del cliente, las canciones ya pedidas muestran «✓ En cola · puesto N» o «Sonando ahora» en vez del botón Cantar.']],
 ['1.6.1','19 nov 2026',['Corregido: el QR de la pantalla del televisor ahora abre la página de clientes (elegir mesa) en vez de abrir la misma pantalla.']],
